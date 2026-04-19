@@ -1,5 +1,12 @@
 # Activity Closure A = G|sinφ| (Parity Lock Mechanism)
 
+
+<!-- HERO_ANIMATION:BEGIN -->
+![Activity closure A = G|sinφ| — parity lock](images/arp_parity_lock.gif)
+
+_Hero animation: **Activity closure A = G|sinφ| — parity lock**. [Download high-resolution MP4](images/arp_parity_lock.mp4)._
+<!-- HERO_ANIMATION:END -->
+
 **ID:** `eq-paper1-activity-closure`  
 **Tier:** derived  
 **Score:** 91  
